@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "strategies": ["next-push", "direct"],
+  "pushMarker": "self.__next_f.push",
+  "membersMarker": "window.room_ids",
+  "activityMarker": "window.butterfly_service",
+  "activityIdPaths": ["pageId"],
+  "projectIdPaths": ["projectId"],
+  "titlePaths": ["title"]
+}
