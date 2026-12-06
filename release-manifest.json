@@ -2,21 +2,21 @@
   "schemaVersion": 1,
   "product": "直播水族馆",
   "subtitle": "多平台直播监看",
-  "version": "1.16.0",
+  "version": "1.16.1",
   "testVersion": null,
-  "gitCommit": "642c77bc4b9ece220bfc3aff445aecb7683a9ecd",
+  "gitCommit": "a50f8a02459e0105e841a82632ad80b690a0c548",
   "gitTreeState": "clean",
-  "builtAtUtc": "2026-11-18T10:47:17.6879194+00:00",
+  "builtAtUtc": "2026-12-06T06:20:51.3857631+00:00",
   "releaseScope": "public",
   "installer": {
-    "fileName": "直播水族馆-Setup-1.16.0.exe",
-    "size": 115865728,
-    "sha256": "d365ee38abb4241fc6337eb38e33d30d540d3f5073b039927e91873fd4cc1352"
+    "fileName": "直播水族馆-Setup-1.16.1.exe",
+    "size": 115881382,
+    "sha256": "f6f3fcd40a6b4263378b320f56e8080c7e22de2639ca76b469c55949317cf7b7"
   },
   "giteeLiteInstaller": {
-    "fileName": "直播水族馆-Setup-1.16.0-Lite.exe",
-    "size": 98563600,
-    "sha256": "87329b4917700b697f5563a7ece0a55ebae8b11ad18bc480e675f1c2b1b51bc1"
+    "fileName": "直播水族馆-Setup-1.16.1-Lite.exe",
+    "size": 98578443,
+    "sha256": "ba26352d25e5aa840984d0504c7996ac29722d34cdd55fae1c3a9bc611f2adcd"
   },
   "publicPackage": {
     "fileCount": 582,
@@ -24,17 +24,17 @@
       {
         "path": "直播水族馆.deps.json",
         "size": 57820,
-        "sha256": "fd735b8036b44441139aa1009222fc72e5e031940e3b5b9b3df80293e2d9d46c"
+        "sha256": "e0043269660636d53d46e695069efa73eb71aff6e5c619755a74b7793ceeb9bc"
       },
       {
         "path": "直播水族馆.dll",
-        "size": 4012032,
-        "sha256": "2317977c53d8de114d584609d6caa5f4a7628e11de901dd598e9a992e86975d2"
+        "size": 4014592,
+        "sha256": "1925ca814dccb98bb4f56e6555376ec168897c614ba5e9f944b9f95f9e3aca3f"
       },
       {
         "path": "直播水族馆.exe",
         "size": 246784,
-        "sha256": "e5cef7256bc60f7f970d23bf6cb0e62ff9583a1e77cc4228547bc7530aaf32e0"
+        "sha256": "1eb7b8e012962bdfd7b7f92f68c8cccc00234b37885398f8aa16ccd34d1a19b3"
       },
       {
         "path": "直播水族馆.runtimeconfig.json",
@@ -283,13 +283,13 @@
       },
       {
         "path": "DouyuMonitor.Core.dll",
-        "size": 883712,
-        "sha256": "eee8c7736d4ad1bdd539183c8e92ed8dba7084cfd20d03ec3aaae2b08fb47750"
+        "size": 885760,
+        "sha256": "e20fcea168a21396d68e433359ce7692e7d992e7ddb24e31348ccfae02cd945b"
       },
       {
         "path": "DouyuMonitor.Infrastructure.dll",
-        "size": 1760256,
-        "sha256": "ba2958bd8f6c36c796636f6ac5cbeac23437dab8410a215618f47ca9364c99d3"
+        "size": 1782272,
+        "sha256": "e0da64b031e2228c21dcdc83a6565e960dde5b872cd86965562dd7681b339d93"
       },
       {
         "path": "dwmcorei.dll",
@@ -304,7 +304,7 @@
       {
         "path": "en-US/直播水族馆.resources.dll",
         "size": 100352,
-        "sha256": "c1b459393ff919db63c2eef1b278d9bcdc78c5f2d788539026e0524d3da7e045"
+        "sha256": "b155b19cdf43c7408a74972bf6831dce64b47f737fbb662bab65152bc974a55d"
       },
       {
         "path": "es/Microsoft.VisualBasic.Forms.resources.dll",
@@ -539,12 +539,12 @@
       {
         "path": "guide/user-guide-english.html",
         "size": 1321869,
-        "sha256": "1bc82201ba1db0e4641da238553a44794bbf1cc01b9369bec461003a22a21a4b"
+        "sha256": "569795533892b327e6b4b7e7bbaf2633497fcbfe079557a017acb7b050fe3d5a"
       },
       {
         "path": "guide/user-guide.html",
         "size": 1320796,
-        "sha256": "8041265bfb726732810375e58392de6692f43f24d528df997d62c92a63b89003"
+        "sha256": "9905af569401a65705bd13eabbc22a5b269e44759c112c6c19ebda53d54ea618"
       },
       {
         "path": "hostfxr.dll",
@@ -2934,23 +2934,23 @@
     ]
   },
   "symbols": {
-    "archivePath": "artifacts/symbols/1.16.0/642c77bc4b9ece220bfc3aff445aecb7683a9ecd",
+    "archivePath": "artifacts/symbols/1.16.1/a50f8a02459e0105e841a82632ad80b690a0c548",
     "fileCount": 3,
     "files": [
       {
         "path": "直播水族馆.pdb",
-        "size": 825760,
-        "sha256": "e330add1208539a2d27c684263d40b2b6d245af320379dffe0307cf984e2fc29"
+        "size": 826192,
+        "sha256": "f977d291fbac404bfb0dd2b6a990817bc90c20991fcb147a801a4a9e18244553"
       },
       {
         "path": "DouyuMonitor.Core.pdb",
-        "size": 219152,
-        "sha256": "abecdd1af4f812acc3ee255ff5a4e74ef4a83eb3a6dd4e941d819fdedd7ef635"
+        "size": 219580,
+        "sha256": "5d5035547fa5ff24b7d09e83f23d4287952ffa250f0b519f819669cbd263a061"
       },
       {
         "path": "DouyuMonitor.Infrastructure.pdb",
-        "size": 380832,
-        "sha256": "8516b9f31082d409efa77bc835ee524b1a53a845c4ebfe377da804f9c52f3dbd"
+        "size": 385004,
+        "sha256": "466c9800ae662dd96dae566172e0850c98908127ee380adf6b9ba3cdc4e40b68"
       }
     ]
   }

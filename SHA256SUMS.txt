@@ -1,3 +1,3 @@
-d365ee38abb4241fc6337eb38e33d30d540d3f5073b039927e91873fd4cc1352  LiveAquarium-Setup-1.16.0.exe
-87329b4917700b697f5563a7ece0a55ebae8b11ad18bc480e675f1c2b1b51bc1  LiveAquarium-Setup-1.16.0-Lite.exe
-8823544a5a0d9fa5aa398ec475b274fc21a3cf1508c7c4250923fbbf5b7fb604  release-manifest.json
+f6f3fcd40a6b4263378b320f56e8080c7e22de2639ca76b469c55949317cf7b7  LiveAquarium-Setup-1.16.1.exe
+ba26352d25e5aa840984d0504c7996ac29722d34cdd55fae1c3a9bc611f2adcd  LiveAquarium-Setup-1.16.1-Lite.exe
+eb13826a00e11dd9da9132539a0f00d1fd5bb0c7c32f2d5b4046133dd8f65d3b  release-manifest.json

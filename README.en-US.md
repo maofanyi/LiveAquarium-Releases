@@ -30,12 +30,12 @@ Also included: manual import of Douyu follows, Douyu activity sections with temp
 
 ## Download and Install
 
-Current version: **1.16.0**
+Current version: **1.16.1**
 
 | Channel | Installer | Notes |
 | --- | --- | --- |
-| [GitHub Releases](https://github.com/maofanyi/LiveAquarium-Releases/releases/latest) | `LiveAquarium-Setup-1.16.0.exe` | Full installer; recommended |
-| [Gitee Releases](https://gitee.com/ntrmao/DouyuMonitor-Releases/releases) | `LiveAquarium-Setup-1.16.0-Lite.exe` | Lite installer; downloads and verifies `yt-dlp` when YouTube or Twitch is first used |
+| [GitHub Releases](https://github.com/maofanyi/LiveAquarium-Releases/releases/latest) | `LiveAquarium-Setup-1.16.1.exe` | Full installer; recommended |
+| [Gitee Releases](https://gitee.com/ntrmao/DouyuMonitor-Releases/releases) | `LiveAquarium-Setup-1.16.1-Lite.exe` | Lite installer; downloads and verifies `yt-dlp` when YouTube or Twitch is first used |
 
 Requires 64-bit Windows 10 or Windows 11. A GPU with D3D11VA support and a current stable driver is recommended. Multiple simultaneous streams consume GPU, CPU, memory, and network bandwidth.
 
@@ -45,19 +45,19 @@ Requires 64-bit Windows 10 or Windows 11. A GPU with D3D11VA support and a curre
 The app does not currently have an Authenticode signature, so Windows may show an “Unknown publisher” warning on first launch. Download only from the official release pages above and verify SHA-256 when needed:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 '.\LiveAquarium-Setup-1.16.0.exe'
+Get-FileHash -Algorithm SHA256 '.\LiveAquarium-Setup-1.16.1.exe'
 ```
 
 GitHub full installer:
 
 ```text
-d365ee38abb4241fc6337eb38e33d30d540d3f5073b039927e91873fd4cc1352
+f6f3fcd40a6b4263378b320f56e8080c7e22de2639ca76b469c55949317cf7b7
 ```
 
 Gitee lite installer:
 
 ```text
-87329b4917700b697f5563a7ece0a55ebae8b11ad18bc480e675f1c2b1b51bc1
+ba26352d25e5aa840984d0504c7996ac29722d34cdd55fae1c3a9bc611f2adcd
 ```
 
 </details>
