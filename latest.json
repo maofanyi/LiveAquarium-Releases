@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "1.16.1",
-  "publishedAt": "2026-12-06",
-  "releasePage": "https://gitee.com/ntrmao/DouyuMonitor-Releases/releases#release-v1.16.1",
-  "summary": "修复了在不同缩放比例的副屏上最大化时，顶部导航栏被截断、房间工具栏位置偏移的问题。恢复斗鱼活动分区入口和主播列表，并支持自动更新活动规则。",
-  "summaryEn": "Fixed a clipped navigation bar and misplaced room toolbar on secondary displays with different scaling. Restored the Douyu event entry and streamer list. Event rules now update automatically.",
+  "latestVersion": "1.17.0",
+  "publishedAt": "2026-12-13",
+  "releasePage": "https://gitee.com/ntrmao/DouyuMonitor-Releases/releases#release-v1.17.0",
+  "summary": "新增「海湾蓝」浅色主题。虎牙支持登录、导入关注和发送弹幕。斗鱼、虎牙、哔哩哔哩和抖音可在清晰度菜单中手动换线。多路观看时，自动清晰度会随布局调整，智能音量均衡也更平稳。",
+  "summaryEn": "Try the new Bay Blue light theme. Sign in to Huya, import follows and send chat messages. Switch playback lines in the quality menu on Douyu, Huya, Bilibili and Douyin. Multi-view now adjusts quality to fit each tile, with steadier volume leveling.",
   "installer": {
-    "fileName": "LiveAquarium-Setup-1.16.1.exe",
-    "size": 115881382,
-    "sha256": "f6f3fcd40a6b4263378b320f56e8080c7e22de2639ca76b469c55949317cf7b7",
+    "fileName": "LiveAquarium-Setup-1.17.0.exe",
+    "size": 115928438,
+    "sha256": "faa81ec2a11e7c9fb29d26f34b33d13cfcb92df5d4ee0d2c5649ff2fcaf73f4d",
     "downloadUrls": [
-      "https://github.com/maofanyi/DouyuMonitor-Releases/releases/download/v1.16.1/LiveAquarium-Setup-1.16.1.exe"
+      "https://github.com/maofanyi/DouyuMonitor-Releases/releases/download/v1.17.0/LiveAquarium-Setup-1.17.0.exe"
     ]
   }
 }

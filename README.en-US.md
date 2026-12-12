@@ -3,8 +3,8 @@
 <div align="center">
   <img src="assets/app-icon.png" width="96" alt="Live Aquarium app icon">
   <h1>Live Aquarium</h1>
-  <p><strong>See multiple live rooms clearly in one window.</strong></p>
-  <p>Windows 10 / 11 · Up to 16 rooms · Public rooms need no sign-in</p>
+  <p><strong>Watch six streaming platforms in one window</strong></p>
+  <p>Windows 10 / 11 · Up to 20 streams with portrait groups · Record up to 4 streams at once</p>
   <p>
     <a href="https://github.com/maofanyi/LiveAquarium-Releases/releases/latest"><strong>Download latest</strong></a>
     · <a href="https://maofanyi.github.io/LiveAquarium-Releases/">Illustrated guide</a>
@@ -12,30 +12,36 @@
   </p>
 </div>
 
-![Live Aquarium multi-room monitoring interface](assets/product-overview-en.png)
+Live Aquarium brings **Douyu, Bilibili, Douyin, Huya, Twitch and YouTube** together on Windows. Watch a tournament on the main tile and keep player perspectives, commentary and other matches in view alongside it. Public rooms need no sign-in.
 
-Live Aquarium is a multi-platform live-stream monitoring app for Windows. It brings public rooms from Douyu, Bilibili, Douyin, Huya, Twitch, and YouTube into one workspace for following multiple streamers, tournaments, or live events at the same time.
+| Midnight | Bay Blue |
+| :---: | :---: |
+| [![Midnight with grouped portrait streams](assets/product-midnight.png)](assets/product-midnight.png) | [![Bay Blue with grouped portrait streams](assets/product-bay-blue.png)](assets/product-bay-blue.png) |
 
-> This is the official release repository for Live Aquarium. It contains installers, user documentation, and release verification data. The application source code is not published here.
+Select either screenshot to enlarge it. Both show the Chinese interface.
 
 ## Highlights
 
-| Multi-platform | Flexible layouts | Independent audio |
-| --- | --- | --- |
-| Paste a room URL to detect its platform and monitor up to 16 rooms | Use 1×1 through 4×4 layouts, a ready-to-fill 2×2 layout, drag-and-drop, and resizing | Use one audio focus or Shift-select multiple rooms, with independent volume and boost controls |
-| **Live danmaku** | **Instant replay** | **Local-first** |
-| Global and per-room controls; signed-in Douyu users can send plain-text chat | Keep roughly the latest 120 seconds, preview with audio, and export GIF or MP4 | Rooms and preferences stay local; Douyu session data is encrypted for the current Windows user |
+| Feature | What you can do |
+| --- | --- |
+| Layouts | Arrange up to 16 individual streams. Group up to three portrait streams in one tile to fit up to 20 streams overall. Drag to rearrange, resize with Ctrl + mouse wheel and save layouts as presets. |
+| Automatic quality | Small tiles favor 720p, enlarged tiles favor 1080p, and single-stream or full-screen views favor the highest available quality. Manual choices take priority. |
+| Playback lines | On Douyu, Bilibili, Douyin and Huya, switch lines in the quality menu when more than one line offers the same quality. Manual choices stay locked. Switch back to Automatic to let Douyu and Huya try another line after a disconnection or sustained severe frame drops. |
+| Audio | Click a stream to hear it, or hold Shift to select several. Adjust each volume separately. Optional volume leveling smooths sustained differences while preserving your relative settings. |
+| Follows and chat | Sign in to Douyu, Bilibili or Huya to import selected follows and send messages. Toggle on-screen chat globally or per stream. Douyu also supports chat level filters, live events and gift statistics. |
+| Replay and recording | Clip up to the last two minutes as a GIF or MP4. Record up to four original streams independently and optionally merge segments when recording ends. |
+| Appearance and settings | Switch between Midnight and Bay Blue. Smaller tiles tuck extra controls under More actions. Export and import your channel list, groups, settings, presets and layout. |
 
-Also included: manual import of Douyu follows, Douyu activity sections with temporary monitoring, long-press tile moving, Ctrl + wheel tile resizing, independent volume, a mute-and-hide boss key, a custom title bar, fullscreen, live-status notifications, controlled official notices, and saved monitoring presets. Eligible replay MP4 clips can export faster.
+This is the official repository for installers, guides and checksums. The application source code is private. See the [release notes](https://github.com/maofanyi/LiveAquarium-Releases/releases) for changes in each version.
 
 ## Download and Install
 
-Current version: **1.16.1**
+Current version: **1.17.0**
 
 | Channel | Installer | Notes |
 | --- | --- | --- |
-| [GitHub Releases](https://github.com/maofanyi/LiveAquarium-Releases/releases/latest) | `LiveAquarium-Setup-1.16.1.exe` | Full installer; recommended |
-| [Gitee Releases](https://gitee.com/ntrmao/DouyuMonitor-Releases/releases) | `LiveAquarium-Setup-1.16.1-Lite.exe` | Lite installer; downloads and verifies `yt-dlp` when YouTube or Twitch is first used |
+| [GitHub Releases](https://github.com/maofanyi/LiveAquarium-Releases/releases/latest) | `LiveAquarium-Setup-1.17.0.exe` | Full installer; recommended |
+| [Gitee Releases](https://gitee.com/ntrmao/DouyuMonitor-Releases/releases) | `LiveAquarium-Setup-1.17.0-Lite.exe` | Lite installer; downloads and verifies `yt-dlp` when YouTube or Twitch is first used |
 
 Requires 64-bit Windows 10 or Windows 11. A GPU with D3D11VA support and a current stable driver is recommended. Multiple simultaneous streams consume GPU, CPU, memory, and network bandwidth.
 
@@ -45,19 +51,19 @@ Requires 64-bit Windows 10 or Windows 11. A GPU with D3D11VA support and a curre
 The app does not currently have an Authenticode signature, so Windows may show an “Unknown publisher” warning on first launch. Download only from the official release pages above and verify SHA-256 when needed:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 '.\LiveAquarium-Setup-1.16.1.exe'
+Get-FileHash -Algorithm SHA256 '.\LiveAquarium-Setup-1.17.0.exe'
 ```
 
 GitHub full installer:
 
 ```text
-f6f3fcd40a6b4263378b320f56e8080c7e22de2639ca76b469c55949317cf7b7
+faa81ec2a11e7c9fb29d26f34b33d13cfcb92df5d4ee0d2c5649ff2fcaf73f4d
 ```
 
 Gitee lite installer:
 
 ```text
-ba26352d25e5aa840984d0504c7996ac29722d34cdd55fae1c3a9bc611f2adcd
+e67d8d443fba6c9cc647dbdad158797e0c8273a5b6a155dc46ccf41037734806
 ```
 
 </details>
@@ -68,7 +74,9 @@ ba26352d25e5aa840984d0504c7996ac29722d34cdd55fae1c3a9bc611f2adcd
 2. Choose or adjust a layout, then drag streamers into place.
 3. Click a tile to switch audio focus; hold Shift to select multiple audio rooms.
 
-Open **Settings → Personal account** to sign in through an isolated official Douyu page. Public-room viewing needs no sign-in. `Ctrl+Alt+B` mutes and hides the app; press it again or use the tray icon to restore the windows.
+To import follows, open **Settings → Personal account**, choose Douyu, Bilibili or Huya, then sign in on the platform’s own page and select the channels to add.
+
+Press `Ctrl+Alt+B` to mute and hide the app. Press it again or click the tray icon to restore the window.
 
 - [Illustrated online guide](https://maofanyi.github.io/LiveAquarium-Releases/)
 - [Chinese text guide](docs/使用说明.md)
@@ -104,18 +112,15 @@ When reporting an issue, include the app version, reproduction steps, and a diag
 
 - Settings are stored in `%LocalAppData%\LiveAquarium\settings.json`.
 - Logs are stored in `%LocalAppData%\LiveAquarium\logs\monitor-YYYYMMDD.log`.
-- Douyu session data and credentials needed to send chat are encrypted for the current Windows user and stored separately from ordinary settings; signing out clears them. The app does not request a platform password.
+- Each platform uses a separate local sign-in profile. Configuration exports exclude sign-in credentials, recordings and replay caches.
+- Douyu gift amounts are estimates based on listed prices. Gift records stay on this device for today and the previous two days. Gift details, amounts and user identities are not uploaded.
 - Anonymous statistics use a randomly generated installation ID and send one daily summary of usage time, platform and layout features, and the country/region code from Windows regional settings. Unsent data is retained locally for up to 14 days.
 - Ordinary errors remain aggregated locally. At most one clearly fatal error is sent automatically per installation per day, and users can explicitly send a redacted report from Diagnostics. Sentry may infer country/region from the connection source IP, but the app does not put the IP into telemetry fields.
-- Room IDs, streamer names, live titles, stream URLs, danmaku, Windows usernames, hardware identifiers, full local paths, complete settings, and complete logs are not sent.
-- Each playing room keeps roughly the latest 120 seconds of bounded compressed audio/video in process memory for local replay. The cache is never uploaded and is released when the app exits.
-- Only preview and export create bounded temporary media files, which are cleaned afterward. GIF/MP4 output defaults to the app's `Highlights` folder and can be changed in Settings.
+- Anonymous telemetry excludes room IDs, streamer names, live titles, stream URLs, danmaku, Windows usernames, hardware identifiers, full local paths, complete settings and complete logs.
+- With replay enabled, each playing room keeps up to 120 seconds of compressed audio and video in memory. The cache is never uploaded and is released when the app exits.
+- Replay previews and exports may create temporary files that are cleaned up afterward. GIF/MP4 output defaults to the app’s `Highlights` folder and can be changed in Settings.
 - Uninstalling does not automatically remove settings, logs, or exported media.
 
 </details>
 
 Do not repackage the installer, present modified builds as official, or distribute unofficial installers under the project name or icon without permission.
-
-### New in 1.13.0
-
-Bilibili accounts, follow synchronization and chat interaction; Douyu gift statistics, group management and title styling. Gift amounts are list-price estimates, not actual payments or income. Records remain on your device for today and the preceding two days, then expire. Gift details, amounts and user identities are not uploaded.
