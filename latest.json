@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "1.17.0",
-  "publishedAt": "2026-12-13",
-  "releasePage": "https://gitee.com/ntrmao/DouyuMonitor-Releases/releases#release-v1.17.0",
-  "summary": "新增「海湾蓝」浅色主题。虎牙支持登录、导入关注和发送弹幕。斗鱼、虎牙、哔哩哔哩和抖音可在清晰度菜单中手动换线。多路观看时，自动清晰度会随布局调整，智能音量均衡也更平稳。",
-  "summaryEn": "Try the new Bay Blue light theme. Sign in to Huya, import follows and send chat messages. Switch playback lines in the quality menu on Douyu, Huya, Bilibili and Douyin. Multi-view now adjusts quality to fit each tile, with steadier volume leveling.",
+  "latestVersion": "1.17.1",
+  "publishedAt": "2026-12-17",
+  "releasePage": "https://gitee.com/ntrmao/DouyuMonitor-Releases/releases#release-v1.17.1",
+  "summary": "优化小窗口工具栏，移动、清晰度、刷新和音量按钮常驻，支持关闭自动精简。修复缩放窗口后工具栏按钮消失的问题。\n\n优化虎牙播放线路选择，增强多平台卡顿识别与自动换线能力，提升播放稳定性。",
+  "summaryEn": "Small tiles keep Move, Quality, Refresh and Volume visible. You can turn off Auto-compact toolbar. Fixed missing controls after resizing.\n\nImproved line selection on Huya. Automatic line switching now responds to repeated stalls across more platforms.",
   "installer": {
-    "fileName": "LiveAquarium-Setup-1.17.0.exe",
-    "size": 115928438,
-    "sha256": "faa81ec2a11e7c9fb29d26f34b33d13cfcb92df5d4ee0d2c5649ff2fcaf73f4d",
+    "fileName": "LiveAquarium-Setup-1.17.1.exe",
+    "size": 115967732,
+    "sha256": "93c8bd3125d4041af85408cf33b398f5e57ca1ec9e94fac795a943ae1ec69cae",
     "downloadUrls": [
-      "https://github.com/maofanyi/DouyuMonitor-Releases/releases/download/v1.17.0/LiveAquarium-Setup-1.17.0.exe"
+      "https://github.com/maofanyi/DouyuMonitor-Releases/releases/download/v1.17.1/LiveAquarium-Setup-1.17.1.exe"
     ]
   }
 }

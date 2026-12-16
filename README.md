@@ -26,22 +26,22 @@
 | --- | --- |
 | 多路同屏 | 普通布局最多 16 路。每个竖屏拼组可放入最多 3 路直播，拼组后同屏最多 20 路。拖动画面换位，按住 Ctrl 滚动鼠标滚轮调整大小，常用布局可保存为监控方案。 |
 | 自动画质 | 多路观看时，小窗优先选 720p，放大的主画面优先选 1080p，单路或全屏优先选最高画质。实际档位取决于平台，手动选择优先。 |
-| 播放线路 | 斗鱼、哔哩哔哩、抖音和虎牙在同一画质有多条线路时，可从清晰度菜单手动换线。选定后会锁定线路，切回「自动」即可解除。自动模式下，斗鱼和虎牙遇到断流或持续严重掉帧时可尝试换线。 |
+| 播放线路 | 斗鱼、哔哩哔哩、抖音和虎牙在同一画质有多条线路时，可从清晰度菜单手动换线。选定后会锁定线路，切回「自动」即可解除。自动模式下，这四个平台在反复卡顿时可尝试同画质换线。斗鱼和虎牙也支持在断流或持续严重掉帧时尝试换线。 |
 | 多路声音 | 点击画面切换声音，按住 Shift 可同时听多路。每路音量都能单独调节，智能音量均衡可减小直播间之间持续的音量差异，并保留手动设置的音量比例。 |
 | 关注与弹幕 | 登录斗鱼、哔哩哔哩或虎牙后，可勾选导入关注的主播、发送弹幕。弹幕可全局或按房间开关。斗鱼还支持弹幕等级过滤、活动分区和礼物统计。 |
 | 回溯与录制 | 从最近最多 2 分钟的画面中截取 GIF 或 MP4。最多同时独立录制 4 路原始直播流，可在录制结束后自动合并分片。 |
-| 外观与配置 | 暗夜、海湾蓝两种主题即时切换。小窗工具栏会把部分按钮收进「更多操作」。关注、分组、软件设置、监控方案和布局支持导入导出。 |
+| 外观与配置 | 暗夜、海湾蓝两种主题即时切换。小窗工具栏按宽度显示按钮，可在「播放设置」中关闭「自动精简工具栏」。关注、分组、软件设置、监控方案和布局支持导入导出。 |
 
 这里是直播水族馆的官方发行仓库，提供安装程序、使用说明和校验信息，应用源码未公开。各版本的改动见[更新日志](https://github.com/maofanyi/LiveAquarium-Releases/releases)。
 
 ## 下载与安装
 
-当前版本：**1.17.0**
+当前版本：**1.17.1**
 
 | 渠道 | 安装包 | 说明 |
 | --- | --- | --- |
-| [GitHub Releases](https://github.com/maofanyi/LiveAquarium-Releases/releases/latest) | `LiveAquarium-Setup-1.17.0.exe` | 完整版，推荐 |
-| [Gitee Releases](https://gitee.com/ntrmao/DouyuMonitor-Releases/releases) | `LiveAquarium-Setup-1.17.0-Lite.exe` | 轻量版；首次使用 YouTube 或 Twitch 时下载并校验 `yt-dlp` |
+| [GitHub Releases](https://github.com/maofanyi/LiveAquarium-Releases/releases/latest) | `LiveAquarium-Setup-1.17.1.exe` | 完整版，推荐 |
+| [Gitee Releases](https://gitee.com/ntrmao/DouyuMonitor-Releases/releases) | `LiveAquarium-Setup-1.17.1-Lite.exe` | 轻量版；首次使用 YouTube 或 Twitch 时下载并校验 `yt-dlp` |
 
 系统要求：Windows 10 或 Windows 11，64 位。推荐使用支持 D3D11VA 的显卡和最新稳定驱动；同时播放多路直播会消耗 GPU、CPU、内存和网络带宽。
 
@@ -51,19 +51,19 @@
 软件目前没有 Authenticode 代码签名，Windows 首次运行时可能显示“未知发布者”。请只从上述官方发行页下载安装包，并在需要时核对 SHA-256：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 '.\LiveAquarium-Setup-1.17.0.exe'
+Get-FileHash -Algorithm SHA256 '.\LiveAquarium-Setup-1.17.1.exe'
 ```
 
 GitHub 完整版：
 
 ```text
-faa81ec2a11e7c9fb29d26f34b33d13cfcb92df5d4ee0d2c5649ff2fcaf73f4d
+93c8bd3125d4041af85408cf33b398f5e57ca1ec9e94fac795a943ae1ec69cae
 ```
 
 Gitee 轻量版：
 
 ```text
-e67d8d443fba6c9cc647dbdad158797e0c8273a5b6a155dc46ccf41037734806
+0cfb977ab75e6d66209728be9efdf7a890f1f004ee710260ba0a286d98d69e5a
 ```
 
 </details>

@@ -26,22 +26,22 @@ Select either screenshot to enlarge it. Both show the Chinese interface.
 | --- | --- |
 | Layouts | Arrange up to 16 individual streams. Group up to three portrait streams in one tile to fit up to 20 streams overall. Drag to rearrange, resize with Ctrl + mouse wheel and save layouts as presets. |
 | Automatic quality | Small tiles favor 720p, enlarged tiles favor 1080p, and single-stream or full-screen views favor the highest available quality. Manual choices take priority. |
-| Playback lines | On Douyu, Bilibili, Douyin and Huya, switch lines in the quality menu when more than one line offers the same quality. Manual choices stay locked. Switch back to Automatic to let Douyu and Huya try another line after a disconnection or sustained severe frame drops. |
+| Playback lines | On Douyu, Bilibili, Douyin and Huya, switch lines in the quality menu when more than one line offers the same quality. Manual choices stay locked. Switch back to Automatic to try another line at the same quality after repeated stalls. Douyu and Huya also support switching after a disconnection or sustained severe frame drops. |
 | Audio | Click a stream to hear it, or hold Shift to select several. Adjust each volume separately. Optional volume leveling smooths sustained differences while preserving your relative settings. |
 | Follows and chat | Sign in to Douyu, Bilibili or Huya to import selected follows and send messages. Toggle on-screen chat globally or per stream. Douyu also supports chat level filters, live events and gift statistics. |
 | Replay and recording | Clip up to the last two minutes as a GIF or MP4. Record up to four original streams independently and optionally merge segments when recording ends. |
-| Appearance and settings | Switch between Midnight and Bay Blue. Smaller tiles tuck extra controls under More actions. Export and import your channel list, groups, settings, presets and layout. |
+| Appearance and settings | Switch between Midnight and Bay Blue. The toolbar adapts to tile width. Turn off Auto-compact toolbar in Playback settings to keep all controls visible. Export and import your channel list, groups, settings, presets and layout. |
 
 This is the official repository for installers, guides and checksums. The application source code is private. See the [release notes](https://github.com/maofanyi/LiveAquarium-Releases/releases) for changes in each version.
 
 ## Download and Install
 
-Current version: **1.17.0**
+Current version: **1.17.1**
 
 | Channel | Installer | Notes |
 | --- | --- | --- |
-| [GitHub Releases](https://github.com/maofanyi/LiveAquarium-Releases/releases/latest) | `LiveAquarium-Setup-1.17.0.exe` | Full installer; recommended |
-| [Gitee Releases](https://gitee.com/ntrmao/DouyuMonitor-Releases/releases) | `LiveAquarium-Setup-1.17.0-Lite.exe` | Lite installer; downloads and verifies `yt-dlp` when YouTube or Twitch is first used |
+| [GitHub Releases](https://github.com/maofanyi/LiveAquarium-Releases/releases/latest) | `LiveAquarium-Setup-1.17.1.exe` | Full installer; recommended |
+| [Gitee Releases](https://gitee.com/ntrmao/DouyuMonitor-Releases/releases) | `LiveAquarium-Setup-1.17.1-Lite.exe` | Lite installer; downloads and verifies `yt-dlp` when YouTube or Twitch is first used |
 
 Requires 64-bit Windows 10 or Windows 11. A GPU with D3D11VA support and a current stable driver is recommended. Multiple simultaneous streams consume GPU, CPU, memory, and network bandwidth.
 
@@ -51,19 +51,19 @@ Requires 64-bit Windows 10 or Windows 11. A GPU with D3D11VA support and a curre
 The app does not currently have an Authenticode signature, so Windows may show an “Unknown publisher” warning on first launch. Download only from the official release pages above and verify SHA-256 when needed:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 '.\LiveAquarium-Setup-1.17.0.exe'
+Get-FileHash -Algorithm SHA256 '.\LiveAquarium-Setup-1.17.1.exe'
 ```
 
 GitHub full installer:
 
 ```text
-faa81ec2a11e7c9fb29d26f34b33d13cfcb92df5d4ee0d2c5649ff2fcaf73f4d
+93c8bd3125d4041af85408cf33b398f5e57ca1ec9e94fac795a943ae1ec69cae
 ```
 
 Gitee lite installer:
 
 ```text
-e67d8d443fba6c9cc647dbdad158797e0c8273a5b6a155dc46ccf41037734806
+0cfb977ab75e6d66209728be9efdf7a890f1f004ee710260ba0a286d98d69e5a
 ```
 
 </details>

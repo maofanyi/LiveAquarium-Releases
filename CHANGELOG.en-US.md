@@ -2,31 +2,25 @@
 
 [简体中文](CHANGELOG.md) | [English](CHANGELOG.en-US.md)
 
-## 1.17.0 (2026-12-13)
+## 1.17.1 (2026-12-17)
 
-### Bay Blue and small windows
+### Toolbar improvements
 
-- Switch between Midnight and Bay Blue under Settings → App & help → Theme. Changes take effect immediately and persist across restarts.
-- Small tiles now tuck secondary toolbar buttons under More actions to keep neighboring streams visible.
+- The toolbar shows as many buttons as the tile width allows.
+- Move, Quality, Refresh and Volume stay visible even on small tiles.
+- Select More actions to expand the full toolbar.
+- To keep the full toolbar visible, turn off Auto-compact toolbar in Settings → Playback.
+- Fixed an issue where all toolbar buttons could disappear after resizing the window or changing the layout.
+- Fixed an issue where the toolbar stayed compact after the tile grew wide enough to show all controls.
 
-### Huya accounts and chat
+### Playback stability
 
-- Sign in to Huya in the app, search and import followed channels, send messages or repeat one with +1. Check whether your message appeared in chat.
-- When signed in, the app checks the quality options available to your account first. If the session is unavailable, it tries guest playback.
-- The account panel shows cached Douyu, Huya and Bilibili profiles immediately and verifies them in the background when needed.
-
-### Stream selection and recovery
-
-- On Douyu, Huya, Bilibili and Douyin, use Switch playback line in the quality menu when multiple lines offer the current quality. Huya guests can use it too.
-- Your line selection stays in place during refreshes, quality changes and recovery. If the line becomes unavailable, choose another or switch back to Automatic.
-- In Automatic mode, Douyu and Huya can try another line at the same quality after a disconnection or a sustained severe frame rate drop. Retries are limited.
-
-### Automatic quality and volume leveling
-
-- In Automatic mode, small tiles favor 720p and enlarged tiles favor 1080p. Single streams and full screen favor the highest available quality. Options vary by platform. Manual choices take priority.
-- Volume leveling adjusts each stream separately while keeping your relative volume settings. Brief cheers or sound effects have less impact on subsequent volume.
+- Automatic line selection on Huya now follows the latest priorities supplied by Huya to reduce stalls on poorly performing lines.
+- Improved detection of repeated stalls on Douyu, Huya, Bilibili and Douyin.
+- When line selection is set to Automatic and playback stalls repeatedly, the app tries another available line at the same quality.
+- If you select a line manually, the app keeps your choice.
 
 ### Other improvements
 
-- Fixed missing avatars for some offline Huya channels.
-- Improved Bilibili account verification and image loading when IPv6 connections stall.
+- Clicking the quality button while its menu is open on hover no longer reopens the menu.
+- Reduced unnecessary background checks for pending anonymous statistics.
