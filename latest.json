@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "1.17.1",
-  "publishedAt": "2026-12-17",
-  "releasePage": "https://gitee.com/ntrmao/DouyuMonitor-Releases/releases#release-v1.17.1",
-  "summary": "优化小窗口工具栏，移动、清晰度、刷新和音量按钮常驻，支持关闭自动精简。修复缩放窗口后工具栏按钮消失的问题。\n\n优化虎牙播放线路选择，增强多平台卡顿识别与自动换线能力，提升播放稳定性。",
-  "summaryEn": "Small tiles keep Move, Quality, Refresh and Volume visible. You can turn off Auto-compact toolbar. Fixed missing controls after resizing.\n\nImproved line selection on Huya. Automatic line switching now responds to repeated stalls across more platforms.",
+  "latestVersion": "1.18.0",
+  "publishedAt": "2026-12-31",
+  "releasePage": "https://gitee.com/ntrmao/DouyuMonitor-Releases/releases#release-v1.18.0",
+  "summary": "斗鱼、哔哩哔哩、虎牙和抖音新增高能留言与粉丝灯牌。点击气泡就能看全文，画面和评论区可分别设置展示时长。主播列表可按最近观看排序。新增多路收听和鼠标操作提示，改进播放刷新与画面色彩处理。\n\n感谢一路陪伴，愿你在 2027 年遇见更多精彩。新年快乐！",
+  "summaryEn": "See highlights and fan badges on Douyu, Bilibili, Huya and Douyin. Set separate durations for video and chat, find recent streams and explore shortcuts. We’ve improved stream refresh and video color.\n\nThanks for being with us. Here’s to more great moments in 2027. Happy New Year!",
   "installer": {
-    "fileName": "LiveAquarium-Setup-1.17.1.exe",
-    "size": 115967732,
-    "sha256": "93c8bd3125d4041af85408cf33b398f5e57ca1ec9e94fac795a943ae1ec69cae",
+    "fileName": "LiveAquarium-Setup-1.18.0.exe",
+    "size": 116045540,
+    "sha256": "2c0fe4ac9e52fee1c46ed2efd23f8eccb4f583229b3a23ec9b454fbf7cad258f",
     "downloadUrls": [
-      "https://github.com/maofanyi/DouyuMonitor-Releases/releases/download/v1.17.1/LiveAquarium-Setup-1.17.1.exe"
+      "https://github.com/maofanyi/DouyuMonitor-Releases/releases/download/v1.18.0/LiveAquarium-Setup-1.18.0.exe"
     ]
   }
 }

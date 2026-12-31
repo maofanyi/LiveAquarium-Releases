@@ -29,6 +29,8 @@ Select either screenshot to enlarge it. Both show the Chinese interface.
 | Playback lines | On Douyu, Bilibili, Douyin and Huya, switch lines in the quality menu when more than one line offers the same quality. Manual choices stay locked. Switch back to Automatic to try another line at the same quality after repeated stalls. Douyu and Huya also support switching after a disconnection or sustained severe frame drops. |
 | Audio | Click a stream to hear it, or hold Shift to select several. Adjust each volume separately. Optional volume leveling smooths sustained differences while preserving your relative settings. |
 | Follows and chat | Sign in to Douyu, Bilibili or Huya to import selected follows and send messages. Toggle on-screen chat globally or per stream. Douyu also supports chat level filters, live events and gift statistics. |
+| Highlights and fan badges | Read highlighted messages on Douyu, Bilibili, Huya and Douyin in the chat panel or enable video bubbles. Click for details and set each duration separately. Filter regular messages by minimum badge level on each platform. |
+| Recently watched | Use the sort button next to Online to find streams you watched recently. Choose Custom order to restore your list. |
 | Replay and recording | Clip up to the last two minutes as a GIF or MP4. Record up to four original streams independently and optionally merge segments when recording ends. |
 | Appearance and settings | Switch between Midnight and Bay Blue. The toolbar adapts to tile width. Turn off Auto-compact toolbar in Playback settings to keep all controls visible. Export and import your channel list, groups, settings, presets and layout. |
 
@@ -36,12 +38,12 @@ This is the official repository for installers, guides and checksums. The applic
 
 ## Download and Install
 
-Current version: **1.17.1**
+Current version: **1.18.0**
 
 | Channel | Installer | Notes |
 | --- | --- | --- |
-| [GitHub Releases](https://github.com/maofanyi/LiveAquarium-Releases/releases/latest) | `LiveAquarium-Setup-1.17.1.exe` | Full installer; recommended |
-| [Gitee Releases](https://gitee.com/ntrmao/DouyuMonitor-Releases/releases) | `LiveAquarium-Setup-1.17.1-Lite.exe` | Lite installer; downloads and verifies `yt-dlp` when YouTube or Twitch is first used |
+| [GitHub Releases](https://github.com/maofanyi/LiveAquarium-Releases/releases/latest) | `LiveAquarium-Setup-1.18.0.exe` | Full installer; recommended |
+| [Gitee Releases](https://gitee.com/ntrmao/DouyuMonitor-Releases/releases) | `LiveAquarium-Setup-1.18.0-Lite.exe` | Lite installer; downloads and verifies `yt-dlp` when YouTube or Twitch is first used |
 
 Requires 64-bit Windows 10 or Windows 11. A GPU with D3D11VA support and a current stable driver is recommended. Multiple simultaneous streams consume GPU, CPU, memory, and network bandwidth.
 
@@ -51,19 +53,19 @@ Requires 64-bit Windows 10 or Windows 11. A GPU with D3D11VA support and a curre
 The app does not currently have an Authenticode signature, so Windows may show an “Unknown publisher” warning on first launch. Download only from the official release pages above and verify SHA-256 when needed:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 '.\LiveAquarium-Setup-1.17.1.exe'
+Get-FileHash -Algorithm SHA256 '.\LiveAquarium-Setup-1.18.0.exe'
 ```
 
 GitHub full installer:
 
 ```text
-93c8bd3125d4041af85408cf33b398f5e57ca1ec9e94fac795a943ae1ec69cae
+2c0fe4ac9e52fee1c46ed2efd23f8eccb4f583229b3a23ec9b454fbf7cad258f
 ```
 
 Gitee lite installer:
 
 ```text
-0cfb977ab75e6d66209728be9efdf7a890f1f004ee710260ba0a286d98d69e5a
+176ccad6a164f375008fbefa85711154082ca92566a3f0ca18623677a8d8ca6a
 ```
 
 </details>
@@ -82,7 +84,7 @@ Press `Ctrl+Alt+B` to mute and hide the app. Press it again or click the tray ic
 - [Chinese text guide](docs/使用说明.md)
 - [Illustrated offline guide](docs/user-guide-english.html) — download the repository and open it in a browser
 
-The onboarding guide and keyboard shortcuts are also available under **Settings → Help**.
+Replay the onboarding guide and multi-room audio tips under **Settings → Help**. Press / for mouse and keyboard shortcuts.
 
 ## Community and Support
 
@@ -115,6 +117,7 @@ When reporting an issue, include the app version, reproduction steps, and a diag
 - Each platform uses a separate local sign-in profile. Configuration exports exclude sign-in credentials, recordings and replay caches.
 - Douyu gift amounts are estimates based on listed prices. Gift records stay on this device for today and the previous two days. Gift details, amounts and user identities are not uploaded.
 - Anonymous statistics use a randomly generated installation ID and send one daily summary of usage time, platform and layout features, and the country/region code from Windows regional settings. Unsent data is retained locally for up to 14 days.
+- Your recent viewing order stays on this device. Anonymous summaries include counts for highlights and fan badges received and displayed, sort mode changes, shortcut tips and use, and video color processing categories. They exclude viewing order, nicknames, message text and amounts.
 - Ordinary errors remain aggregated locally. At most one clearly fatal error is sent automatically per installation per day, and users can explicitly send a redacted report from Diagnostics. Sentry may infer country/region from the connection source IP, but the app does not put the IP into telemetry fields.
 - Anonymous telemetry excludes room IDs, streamer names, live titles, stream URLs, danmaku, Windows usernames, hardware identifiers, full local paths, complete settings and complete logs.
 - With replay enabled, each playing room keeps up to 120 seconds of compressed audio and video in memory. The cache is never uploaded and is released when the app exits.
